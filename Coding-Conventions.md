@@ -12,3 +12,7 @@ Names:
 
 Use CRUD verbs (Create, Update, Delete, Get) for Repositories and Service.  
 Use HTTP verbs (Post, Put, Get, Delete) for Controllers.
+
+Models:  
+Id - For primary keys  
+ModelNameId - For identifier
