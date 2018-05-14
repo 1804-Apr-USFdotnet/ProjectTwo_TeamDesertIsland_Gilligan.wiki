@@ -1,7 +1,7 @@
-PROBLEM: 
+PROBLEM:   
 Everyone likes music, everyone likes to find new music they love, it’s hard to find new music you love. 
 
-SOLUTION: 
+SOLUTION:   
 Gilligan is a social network that allows people to find and share potential new music they may enjoy. Our solution is to limit personal choices but allow an infinite number of social choices. 
 
 TECHNOLOGY STACK: 
