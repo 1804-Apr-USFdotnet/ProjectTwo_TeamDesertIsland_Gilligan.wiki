@@ -1,4 +1,4 @@
-## Gillian Wiki  
+## Gilligan Wiki  
 
 Gilligan is a social network that allows users to find new music they love. 
 
